@@ -1,0 +1,15 @@
+# .gitleaks.toml
+# Custom Gitleaks configuration file for sailing-serai to extend default rules and allowlist common non-sensitive files/paths.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore example values in documentation, templates, and typical false-positive files"
+paths = [
+    '''(?i)docs/.*''',
+    '''(?i)README\.md''',
+    '''(?i)LICENSE''',
+    '''(?i)\.env\.example''',
+    '''(?i)tests?/.*''',
+]
