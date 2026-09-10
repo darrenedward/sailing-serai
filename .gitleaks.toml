@@ -1,0 +1,13 @@
+# Custom Gitleaks configuration file for sailing-serai
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore example values in documentation, templates, and typical false-positive files"
+paths = [
+    '''(?i)docs/.*''',
+    '''(?i)README\.md''',
+    '''(?i)LICENSE''',
+    '''(?i)\.env\.example''',
+    '''(?i)tests?/.*''',
+]
