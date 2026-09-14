@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignore documentation and test false positives"
+paths = ['''(?i)docs/.*''', '''(?i)README\.md''', '''(?i)LICENSE''', '''(?i)\.env\.example''', '''(?i)tests?/.*''']
